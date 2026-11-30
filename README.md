@@ -1,3 +1,11 @@
+# ViEbook – Thư viện tri thức Việt hóa
+
+[Thư viện trực tuyến (khi bật GitHub Pages)](https://xulytiengviet.github.io/ViEbook/) · [Danh mục tiếng Việt JSON](catalog.vi.json)
+
+91 tệp PDF, 8 chuyên ngành. Trang HTML tự chứa dữ liệu, có tìm kiếm không dấu, bộ lọc, chế độ tối, danh sách đã lưu và xuất JSON. Nhan đề Việt hóa và giới thiệu sơ bộ theo kiến thức thư mục; chưa đối chiếu toàn văn PDF. Mở index.html trong trình duyệt hoặc cấu hình Pages từ master / (root). Giấy phép mã nguồn không mặc nhiên áp dụng cho sách.
+
+---
+
 ## 电子书
 
 
