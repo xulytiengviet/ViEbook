@@ -685,22 +685,38 @@
     "id": "machine-learning-2",
     "category": "Học máy & AI",
     "title": "Mạng nơ-ron và học sâu – bản tiếng Anh",
-    "author": "Michael Nielsen (cần đối chiếu)",
+    "author": "Michael A. Nielsen",
     "original": "Neural Networks and Deep Learning-eng",
-    "summary": "Giới thiệu mạng nơ-ron, lan truyền ngược, cải thiện quá trình học và mạng học sâu qua ví dụ nhận dạng.",
-    "basis": "Giới thiệu theo nhan đề và kiến thức thư mục; chưa đối chiếu toàn văn PDF",
+    "summary": "Giáo trình trực tuyến miễn phí giải thích cách mạng nơ-ron học từ dữ liệu, lan truyền ngược, cải thiện huấn luyện, khả năng xấp xỉ hàm và mạng tích chập sâu. Ví dụ nhận dạng chữ số MNIST kết nối lý thuyết với thực hành.",
+    "basis": "Giới thiệu đối chiếu mô tả tác phẩm, trích dẫn của tác giả và WorldCat; chưa đối chiếu toàn văn bản PDF lưu trong ViEbook.",
     "path": "Machine_Learning/Neural Networks and Deep Learning-eng.pdf",
     "bytes": 14049596,
     "possibleLfs": false,
     "domains": [
       "Mô hình ngôn ngữ lớn & AI",
-      "Khoa học dữ liệu"
+      "Khoa học dữ liệu",
+      "GIS & trí tuệ địa không gian",
+      "IoT & hệ nhúng"
     ],
-    "application": "Cài đặt lan truyền ngược và kiểm tra gradient trên mạng nhỏ trước khi học kiến trúc Transformer.",
+    "application": "Thực hành tính gradient, huấn luyện và đánh giá mạng nhỏ trước khi học Transformer/LLM; vận dụng CNN để phân loại ảnh viễn thám, nhận dạng tín hiệu và triển khai TinyML. Đây là các hướng mở rộng hiện đại, không phải nội dung LLM hoặc GIS trực tiếp của sách.",
     "year": 2015,
-    "yearNote": "Năm tác phẩm tham khảo; chưa xác minh bản PDF",
-    "yearSource": null,
-    "applicationBasis": "Gợi ý vận dụng hiện đại do ViEbook biên soạn; không khẳng định sách trình bày trực tiếp các công nghệ này."
+    "yearNote": "Năm xuất bản của tác phẩm theo trích dẫn của tác giả và WorldCat; chưa đối chiếu trang xuất bản của PDF trong kho.",
+    "yearSource": "https://search.worldcat.org/title/Neural-networks-and-deep-learning/oclc/1139152364",
+    "applicationBasis": "Gợi ý vận dụng hiện đại do ViEbook biên soạn; không khẳng định sách trình bày trực tiếp các công nghệ này.",
+    "publisher": "Determination Press",
+    "license": "CC BY-NC 3.0 – ghi công, phi thương mại",
+    "officialUrl": "https://neuralnetworksanddeeplearning.com/index.html",
+    "codeUrl": "https://github.com/mnielsen/neural-networks-and-deep-learning",
+    "featured": true,
+    "chapters": [
+      "Nhận dạng chữ số viết tay bằng mạng nơ-ron",
+      "Thuật toán lan truyền ngược",
+      "Cải thiện cách học của mạng nơ-ron",
+      "Khả năng xấp xỉ hàm của mạng nơ-ron",
+      "Khó khăn khi huấn luyện mạng sâu",
+      "Học sâu và mạng nơ-ron tích chập"
+    ],
+    "citation": "Nielsen, M. A. (2015). Neural Networks and Deep Learning. Determination Press."
   },
   {
     "id": "machine-learning-3",

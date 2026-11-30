@@ -1,4 +1,8 @@
-# ViEbook 2.0 – Thư viện học thuật số tiếng Việt
+# ViEbook 2.0 – Thư viện học thuật số tiếng Việt 
+
+## Sách nổi bật
+
+Michael A. Nielsen, *Neural Networks and Deep Learning*, Determination Press, 2015. Tác phẩm miễn phí theo CC BY-NC 3.0; [mã thực hành](https://github.com/mnielsen/neural-networks-and-deep-learning), [thư mục WorldCat](https://search.worldcat.org/title/Neural-networks-and-deep-learning/oclc/1139152364). Ảnh bìa do người dùng cung cấp. Giao diện ưu tiên giới thiệu tác phẩm và 6 chương, không khẳng định doanh số best seller.
 
 [Tra cứu trực tuyến](https://xulytiengviet.github.io/ViEbook/) · [Dữ liệu danh mục](catalog.vi.json)
 
