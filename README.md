@@ -1,3 +1,11 @@
+# ViEbook 2.0 – Thư viện học thuật số tiếng Việt
+
+[Tra cứu trực tuyến](https://xulytiengviet.github.io/ViEbook/) · [Dữ liệu danh mục](catalog.vi.json)
+
+Giao diện tối giản lấy cảm hứng từ MIT Libraries (dự án độc lập), chữ không chân, tìm kiếm không dấu, lọc chuyên ngành/hướng ứng dụng/năm, phân trang, dạng danh sách/lưới, chế độ tối và lưu sách. 91/91 mục có gợi ý ứng dụng riêng; 35/91 mục có năm tham khảo kèm cơ sở, phần còn lại ghi chưa xác minh. Không coi năm nguyên tác là năm bản PDF; chưa đối chiếu toàn văn. Dùng index.html và library.js cùng thư mục để chạy ngoại tuyến. Không tải trực tiếp sách chưa xác minh bản quyền.
+
+---
+
 # ViEbook – Thư viện tri thức Việt hóa
 
 [Thư viện trực tuyến (khi bật GitHub Pages)](https://xulytiengviet.github.io/ViEbook/) · [Danh mục tiếng Việt JSON](catalog.vi.json)

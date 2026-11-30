@@ -1,0 +1,20 @@
+name: Kiểm tra thư viện
+on:
+  push:
+    paths: [index.html, library.js, catalog.vi.json, tests/check_catalog.py, .github/workflows/library-check.yml]
+  workflow_dispatch:
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+          sparse-checkout: |
+            index.html
+            library.js
+            catalog.vi.json
+            tests/check_catalog.py
+          sparse-checkout-cone-mode: false
+      - run: node --check library.js
+      - run: python3 tests/check_catalog.py
